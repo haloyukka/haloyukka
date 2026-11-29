@@ -18,6 +18,16 @@
 
 ## 🥳 参加予定
 
+### 電音部 STACK BATTLE PARTY 第4回
+
+* 2026/11/29(日) 19:30 開場
+* namcoTOKYO（東京都）
+* <https://denonbu.jp/detail/8/3420>
+
+> [!NOTE]
+> ※20:30 開演。メンシVIPは入場無料（2026年10月または11月の「電音部メンバーシップ」加入・更新時のメールを提示）。<br>
+>　一般入場は￥1,000（1ドリンク or 2,000円飲み放題を選択）。
+
 ### BEATCITY JAPAN MUSIC presents BEATCITY JAPAN 2027 PRE
 
 * 2026/12/12(土) 16:15 開場

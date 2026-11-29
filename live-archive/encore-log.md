@@ -46,6 +46,12 @@
 * duo MUSIC EXCHANGE
 * <https://tribalcon.zaiko.io/ja/e/kmnparty-vol9>
 
+### SNOW MIKU LIVE! 2027
+
+* 2027/02/06(土) 16:00 開場（夜公演）
+* Zepp Sapporo（北海道）
+* <https://snowmiku.com/2027/event-live.html>
+
 ### HYPERSAW/超躁
 
 * 2027年02月20日 (土) 16:00 会場

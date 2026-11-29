@@ -52,9 +52,6 @@
 * WOMB
 * <https://tribalcon.zaiko.io/ja/e/hypersaw-utsu-p-oneman>
 
-> [!NOTE]
-> ※応募抽選中
-
 ### MIX TOKYO DJ PARTY "NEO"
 
 * 2027/02/27 (土) 23:00 開場

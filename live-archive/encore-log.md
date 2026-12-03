@@ -28,6 +28,16 @@
 > ※20:30 開演。メンシVIPは入場無料（2026年10月または11月の「電音部メンバーシップ」加入・更新時のメールを提示）。<br>
 >　一般入場は￥1,000（1ドリンク or 2,000円飲み放題を選択）。
 
+### Midnight Grand Orchestra RE:IGNITION Series「Midnight Mission」
+
+* 2026/12/05(土) 17:00 開場
+* LaLa arena TOKYO-BAY（千葉県）
+* <https://midnight-grand-orchestra.jp/midnight-mission-re-ignition/>
+
+> [!NOTE]
+> ※18:00 開演。全席入場無料。電子チケット（チケプラアプリ）で入場。<br>
+>　同行者がいる場合は、来場前にチケット券面の「渡す」から分配が必要。
+
 ### BEATCITY JAPAN MUSIC presents BEATCITY JAPAN 2027 PRE
 
 * 2026/12/12(土) 16:15 開場

@@ -1,4 +1,4 @@
-# encore-log
+え# encore-log
 
 [← Live Archive](./README.md) / [← HOME](../README.md)
 
@@ -17,16 +17,6 @@
 ---
 
 ## 🥳 参加予定
-
-### 電音部 STACK BATTLE PARTY 第4回
-
-* 2026/11/29(日) 19:30 開場
-* namcoTOKYO（東京都）
-* <https://denonbu.jp/detail/8/3420>
-
-> [!NOTE]
-> ※20:30 開演。メンシVIPは入場無料（2026年10月または11月の「電音部メンバーシップ」加入・更新時のメールを提示）。<br>
->　一般入場は￥1,000（1ドリンク or 2,000円飲み放題を選択）。
 
 ### Midnight Grand Orchestra RE:IGNITION Series「Midnight Mission」
 
@@ -85,6 +75,16 @@
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ## 📜 History
+
+### 電音部 STACK BATTLE PARTY 第4回
+
+* 2026/11/29(日) 19:30 開場
+* namcoTOKYO（東京都）
+* <https://denonbu.jp/detail/8/3420>
+
+> [!NOTE]
+> ※20:30 開演。メンシVIPは入場無料（2026年10月または11月の「電音部メンバーシップ」加入・更新時のメールを提示）。<br>
+>　一般入場は￥1,000（1ドリンク or 2,000円飲み放題を選択）。
 
 ### GOLD DISC
 

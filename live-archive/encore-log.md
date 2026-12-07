@@ -46,6 +46,16 @@
 * duo MUSIC EXCHANGE
 * <https://tribalcon.zaiko.io/ja/e/kmnparty-vol9>
 
+### Aiobahn +81「DEMON'S SHOT」RELEASE PARTY
+
+* 2026/12/20(日) 17:00 開場
+* WARP SHINJUKU（東京都）
+* <https://demonsshot.zaiko.io/ja/e/aiobahn-demons-shot-2026>
+
+> [!NOTE]
+> ※17:00 OPEN / START、21:00 CLOSE。前売 ¥3,000（+1drink）、当日 ¥3,500（+1drink）。<br>
+>　電子チケット（ZAIKO）で入場。顔写真付き身分証（生年月日記載）が必要。
+
 ### SNOW MIKU LIVE! 2027
 
 * 2027/02/06(土) 16:00 開場（夜公演）

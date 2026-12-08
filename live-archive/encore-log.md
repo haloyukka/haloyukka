@@ -56,6 +56,16 @@
 > ※17:00 OPEN / START、21:00 CLOSE。前売 ¥3,000（+1drink）、当日 ¥3,500（+1drink）。<br>
 >　電子チケット（ZAIKO）で入場。顔写真付き身分証（生年月日記載）が必要。
 
+### GOLD DISC
+
+* 2027/01/15(金) 23:00 開場
+* ZEROTOKYO
+* <https://zerotokyo.zaiko.io/ja/e/gold-disc-0115>
+
+> [!NOTE]
+> ※22:00 整列開始。DOOR ¥4,500、FASTPASS TICKET ¥4,000、アップグレード付きFASTPASS TICKET ¥6,000。<br>
+>　前売り券の販売は 1/14(木) 23:59 まで。
+
 ### SNOW MIKU LIVE! 2027
 
 * 2027/02/06(土) 16:00 開場（夜公演）

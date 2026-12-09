@@ -18,16 +18,6 @@
 
 ## 🥳 参加予定
 
-### Midnight Grand Orchestra RE:IGNITION Series「Midnight Mission」
-
-* 2026/12/05(土) 17:00 開場
-* LaLa arena TOKYO-BAY（千葉県）
-* <https://midnight-grand-orchestra.jp/midnight-mission-re-ignition/>
-
-> [!NOTE]
-> ※18:00 開演。全席入場無料。電子チケット（チケプラアプリ）で入場。<br>
->　同行者がいる場合は、来場前にチケット券面の「渡す」から分配が必要。
-
 ### BEATCITY JAPAN MUSIC presents BEATCITY JAPAN 2027 PRE
 
 * 2026/12/12(土) 16:15 開場
@@ -95,6 +85,16 @@
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ## 📜 History
+
+### Midnight Grand Orchestra RE:IGNITION Series「Midnight Mission」
+
+* 2026/12/05(土) 17:00 開場
+* LaLa arena TOKYO-BAY（千葉県）
+* <https://midnight-grand-orchestra.jp/midnight-mission-re-ignition/>
+
+> [!NOTE]
+> ※18:00 開演。全席入場無料。電子チケット（チケプラアプリ）で入場。<br>
+>　同行者がいる場合は、来場前にチケット券面の「渡す」から分配が必要。
 
 ### 電音部 STACK BATTLE PARTY 第4回
 

@@ -18,12 +18,6 @@
 
 ## 🥳 参加予定
 
-### BEATCITY JAPAN MUSIC presents BEATCITY JAPAN 2027 PRE
-
-* 2026/12/12(土) 16:15 開場
-* Veats Shibuya
-* <https://www.beatcityjapan.com/>
-
 ### "U" -Aoide Launch Party-
 
 * 2026/12/13(日) 14:00 開場
@@ -41,6 +35,16 @@
 * 2026/12/20(日) 17:00 開場
 * WARP SHINJUKU（東京都）
 * <https://demonsshot.zaiko.io/ja/e/aiobahn-demons-shot-2026>
+
+> [!NOTE]
+> ※17:00 OPEN / START、21:00 CLOSE。前売 ¥3,000（+1drink）、当日 ¥3,500（+1drink）。<br>
+>　電子チケット（ZAIKO）で入場。顔写真付き身分証（生年月日記載）が必要。
+
+### プロジェクトセカイ COLORFUL LIVE 6th – Crossing –  
+
+* 2026/12/27(日) 11:00 開場
+* ワールド記念ホール（神戸ポートアイランドホール）（兵庫県） 
+* <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 > [!NOTE]
 > ※17:00 OPEN / START、21:00 CLOSE。前売 ¥3,000（+1drink）、当日 ¥3,500（+1drink）。<br>
@@ -85,6 +89,12 @@
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ## 📜 History
+
+### BEATCITY JAPAN MUSIC presents BEATCITY JAPAN 2027 PRE
+
+* 2026/12/12(土) 16:15 開場
+* Veats Shibuya
+* <https://www.beatcityjapan.com/>
 
 ### Midnight Grand Orchestra RE:IGNITION Series「Midnight Mission」
 

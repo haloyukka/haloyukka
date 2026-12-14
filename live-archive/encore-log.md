@@ -1,4 +1,4 @@
-え# encore-log
+# encore-log
 
 [← Live Archive](./README.md) / [← HOME](../README.md)
 
@@ -45,10 +45,6 @@
 * 2026/12/27(日) 11:00 開場
 * ワールド記念ホール（神戸ポートアイランドホール）（兵庫県） 
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
-
-> [!NOTE]
-> ※17:00 OPEN / START、21:00 CLOSE。前売 ¥3,000（+1drink）、当日 ¥3,500（+1drink）。<br>
->　電子チケット（ZAIKO）で入場。顔写真付き身分証（生年月日記載）が必要。
 
 ### GOLD DISC
 

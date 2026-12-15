@@ -20,7 +20,7 @@
 
 ### KMNPARTY vol.9
 
-* 2026/12/20(日) 未定 開場
+* 2026/12/20(日) 14:00 開場
 * duo MUSIC EXCHANGE
 * <https://tribalcon.zaiko.io/ja/e/kmnparty-vol9>
 

@@ -85,7 +85,7 @@
 * 2026/12/13(日) 14:00 開場
 * LIQUIDROOM
 * <https://aoide.zaiko.io/ja/e/u-aoide-launch-party>
-* 
+
 ### BEATCITY JAPAN MUSIC presents BEATCITY JAPAN 2027 PRE
 
 * 2026/12/12(土) 16:15 開場

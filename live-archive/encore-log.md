@@ -18,12 +18,6 @@
 
 ## 🥳 参加予定
 
-### "U" -Aoide Launch Party-
-
-* 2026/12/13(日) 14:00 開場
-* LIQUIDROOM
-* <https://aoide.zaiko.io/ja/e/u-aoide-launch-party>
-
 ### KMNPARTY vol.9
 
 * 2026/12/20(日) 未定 開場
@@ -86,6 +80,12 @@
 
 ## 📜 History
 
+### "U" -Aoide Launch Party-
+
+* 2026/12/13(日) 14:00 開場
+* LIQUIDROOM
+* <https://aoide.zaiko.io/ja/e/u-aoide-launch-party>
+* 
 ### BEATCITY JAPAN MUSIC presents BEATCITY JAPAN 2027 PRE
 
 * 2026/12/12(土) 16:15 開場

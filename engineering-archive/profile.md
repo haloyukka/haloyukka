@@ -4,7 +4,7 @@
 
 ## Summary
 
-> Software Engineer / AI × Engineering / Tokyo
+> Software Engineer / SI × Engineering / Tokyo
 
 - **Focus:** Generative AI の業務活用 / Python による自動化 / GCP・AWS のクラウド / SQL・データ処理
 - **Style:** 仕組みで解決する。人間が読めて、機械も扱える形でデータと手順を残す

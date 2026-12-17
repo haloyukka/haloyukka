@@ -50,6 +50,12 @@
 > ※22:00 整列開始。DOOR ¥4,500、FASTPASS TICKET ¥4,000、アップグレード付きFASTPASS TICKET ¥6,000。<br>
 >　前売り券の販売は 1/14(木) 23:59 まで。
 
+### KMNZ 6th ONE-MAN LIVE "BREAK OUT"
+
+* 2027/01/30(土) 17:30 開場
+* Shibuya LOVEZ（東京都）
+* <https://rkmusic.jp/info/1049/>
+
 ### SNOW MIKU LIVE! 2027
 
 * 2027/02/06(土) 16:00 開場（夜公演）

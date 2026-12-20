@@ -18,12 +18,6 @@
 
 ## 🥳 参加予定
 
-### KMNPARTY vol.9
-
-* 2026/12/20(日) 14:00 開場
-* duo MUSIC EXCHANGE
-* <https://tribalcon.zaiko.io/ja/e/kmnparty-vol9>
-
 ### Aiobahn +81「DEMON'S SHOT」RELEASE PARTY
 
 * 2026/12/20(日) 17:00 開場
@@ -79,6 +73,12 @@
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ## 📜 History
+
+### KMNPARTY vol.9
+
+* 2026/12/20(日) 14:00 開場
+* duo MUSIC EXCHANGE
+* <https://tribalcon.zaiko.io/ja/e/kmnparty-vol9>
 
 ### "U" -Aoide Launch Party-
 

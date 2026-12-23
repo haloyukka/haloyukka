@@ -2,10 +2,6 @@
 
 [← Creative Archive](./README.md) / [← HOME](../README.md)
 
-## Summary
-
-{{temp}}
-
 ## Project Index
 
 ### Layout / Design
@@ -20,6 +16,7 @@
 |luminode-mock|<https://haloyukka.github.io/luminode-mock/>|<https://github.com/haloyukka/luminode-mock>|🟢 Active|
 |Live-clock-blood|<https://haloyukka.github.io/Live-clock-blood/>|<https://github.com/haloyukka/Live-clock-blood>|🟢 Active|
 |ghosts|<https://haloyukka.github.io/ghosts/>|<https://github.com/haloyukka/ghosts>|🟢 Active|
+|after-the-last-train|<https://haloyukka.github.io/after-the-last-train/>|<https://github.com/haloyukka/after-the-last-train>|🟢 Active|
 
 ### Game
 

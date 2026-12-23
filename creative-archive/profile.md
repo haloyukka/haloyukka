@@ -2,10 +2,6 @@
 
 [← Creative Archive](./README.md) / [← HOME](../README.md)
 
-## Summary
-
-{{temp}}
-
 ## Skills
 
 | Level | 意味 |

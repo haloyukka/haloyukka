@@ -18,16 +18,6 @@
 
 ## 🥳 参加予定
 
-### Aiobahn +81「DEMON'S SHOT」RELEASE PARTY
-
-* 2026/12/20(日) 17:00 開場
-* WARP SHINJUKU（東京都）
-* <https://demonsshot.zaiko.io/ja/e/aiobahn-demons-shot-2026>
-
-> [!NOTE]
-> ※17:00 OPEN / START、21:00 CLOSE。前売 ¥3,000（+1drink）、当日 ¥3,500（+1drink）。<br>
->　電子チケット（ZAIKO）で入場。顔写真付き身分証（生年月日記載）が必要。
-
 ### プロジェクトセカイ COLORFUL LIVE 6th – Crossing –  
 
 * 2026/12/27(日) 11:00 開場
@@ -82,6 +72,16 @@
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ## 📜 History
+
+### Aiobahn +81「DEMON'S SHOT」RELEASE PARTY
+
+* 2026/12/20(日) 17:00 開場
+* WARP SHINJUKU（東京都）
+* <https://demonsshot.zaiko.io/ja/e/aiobahn-demons-shot-2026>
+
+> [!NOTE]
+> ※17:00 OPEN / START、21:00 CLOSE。前売 ¥3,000（+1drink）、当日 ¥3,500（+1drink）。<br>
+>　電子チケット（ZAIKO）で入場。顔写真付き身分証（生年月日記載）が必要。
 
 ### KMNPARTY vol.9
 

@@ -18,7 +18,25 @@
 
 ---
 
-## 🔎 EXPLORE
+## // NOW
+
+**NEXT LIVE**
+
+| Date | Event | Venue |
+|---|---|---|
+| 2026/12/27 | [プロジェクトセカイ COLORFUL LIVE 6th – Crossing –](https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html) | ワールド記念ホール（兵庫） |
+| 2026/12/30 | [VIRAL](https://zerotokyo.zaiko.io/ja/e/viral-1230) | ZEROTOKYO（東京） |
+| 2027/01/15 | [GOLD DISC](https://zerotokyo.zaiko.io/ja/e/gold-disc-0115) | ZEROTOKYO（東京） |
+
+[→ すべての予定・履歴](./live-archive/encore-log.md)
+
+**SETLIST**
+
+[→ 初音ミク「マジカルミライ 2026」in TOKYO（8/29 夜公演）](./live-archive/setlists/2026/magical-mirai/2026-08-29_magical-mirai-tokyo-night.md)
+
+---
+
+## // EXPLORE
 
 <table>
 <tr>
@@ -69,66 +87,27 @@ UIUX技術検証の記録
 
 ---
 
-## ⌨️ TYPING
+## // TYPING
 
 - Keyboard: REALFORCE R3S（有線 / フル / 45g / 英語配列 / ブラック / R3SB11）
 - Record: [monkeytype](https://monkeytype.com/profile/haloyukka)
 
 ---
 
-## 🤪 FEATURED
+## // FEATURED
 
-### 💻 ENGINEERING
-
-- ✦ cyber-color-picker
-  - 推し色を探すサイバー調カラーピッカー
+- ✦ **cyber-color-picker**：推し色を探すサイバー調カラーピッカー
   - [→ Live Demo](https://haloyukka.github.io/cyber-color-picker/) ・ [Code](https://github.com/haloyukka/cyber-color-picker)
-- ✦ Prompt Form
-  - {{変数名}} を含むプロンプトを貼り付けると、入力フォームがその場でできます。
-  - [→ Live Demo](https://haloyukka.github.io/prompt-form/) ・ [Code](https://github.com/haloyukka/prompt-form)
-- ✦ SVG Image Converter
-  - SVGをブラウザ内で処理し、PNG / JPEG / WebP / GIF（静止画）/ BMP / TIFF / ICOへ変換する
-  - [→ Live Demo](https://haloyukka.github.io/svg-image-converter/) ・ [Code](https://github.com/haloyukka/svg-image-converter)
-
-[→ すべてを見る](./engineering-archive/project.md)
-
-### 🎨 CREATIVE
-
-- ✦ gerstner-water-demo
-  - 波のゆらぎシミュレーター
-  - [→ Live Demo](https://haloyukka.github.io/gerstner-water-demo/) ・ [Code](https://github.com/haloyukka/gerstner-water-demo)
-- ✦ design-share-lp-retro
-  - CRT 風ランディングページ
-  - [→ Live Demo](https://haloyukka.github.io/design-share-lp-retro/) ・ [Code](https://github.com/haloyukka/design-share-lp-retro)
-- ✦ bg-patterns
-  - 背景パターン集
-  - [→ Live Demo](https://haloyukka.github.io/bg-patterns/) ・ [Code](https://github.com/haloyukka/bg-patterns)
-- ✦ circular_audio_spectrum
-  - 円形オーディオスペクトラム
-  - [→ Live Demo](https://haloyukka.github.io/circular_audio_spectrum/) ・ [Code](https://github.com/haloyukka/circular_audio_spectrum)
-- ✦ ghosts
-  - 夜のゆうれい通り
-  - [→ Live Demo](https://haloyukka.github.io/ghosts/) ・ [Code](https://github.com/haloyukka/ghosts)
-- ✦ after-the-last-train
-  - 終電のあと
+- ✦ **after-the-last-train**：終電のあと
   - [→ Live Demo](https://haloyukka.github.io/after-the-last-train/) ・ [Code](https://github.com/haloyukka/after-the-last-train)
+- ✦ **Prompt Form**：{{変数名}} を含むプロンプトから入力フォームを作る
+  - [→ Live Demo](https://haloyukka.github.io/prompt-form/) ・ [Code](https://github.com/haloyukka/prompt-form)
 
-[→ すべてを見る](./creative-archive/project.md)
-
-### 🎮 GAME
-
-- ✦ hakoiri-musume
-  - 箱入り娘
-  - [→ Live Demo](https://haloyukka.github.io/hakoiri-musume/) ・ [Code](https://github.com/haloyukka/hakoiri-musume)
-- ✦ tetris
-  - テトリス
-  - [→ Live Demo](https://haloyukka.github.io/tetris/) ・ [Code](https://github.com/haloyukka/tetris)
-
-[→ すべてを見る](./creative-archive/project.md)
+**すべて見る**：[ENGINEERING](./engineering-archive/project.md) ・ [CREATIVE](./creative-archive/project.md) ・ [GAME](./creative-archive/project.md#game)
 
 ---
 
-## 🌐 LINKS
+## // LINKS
 
 | Service | Link | |
 |---|---|---|

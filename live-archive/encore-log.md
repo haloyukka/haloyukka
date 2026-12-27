@@ -18,12 +18,6 @@
 
 ## 🥳 参加予定
 
-### プロジェクトセカイ COLORFUL LIVE 6th – Crossing –  
-
-* 2026/12/27(日) 11:00 開場
-* ワールド記念ホール（神戸ポートアイランドホール）（兵庫県） 
-* <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
-
 ### VIRAL
 
 * 2026/12/30(水) 23:00 開場
@@ -72,6 +66,12 @@
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ## 📜 History
+
+### プロジェクトセカイ COLORFUL LIVE 6th – Crossing –  
+
+* 2026/12/27(日) 11:00 開場
+* ワールド記念ホール（神戸ポートアイランドホール）（兵庫県） 
+* <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ### Aiobahn +81「DEMON'S SHOT」RELEASE PARTY
 

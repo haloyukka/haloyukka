@@ -17,6 +17,9 @@
 |Live-clock-blood|<https://haloyukka.github.io/Live-clock-blood/>|<https://github.com/haloyukka/Live-clock-blood>|🟢 Active|
 |ghosts|<https://haloyukka.github.io/ghosts/>|<https://github.com/haloyukka/ghosts>|🟢 Active|
 |after-the-last-train|<https://haloyukka.github.io/after-the-last-train/>|<https://github.com/haloyukka/after-the-last-train>|🟢 Active|
+|cybernetic-floating-watermill|<https://haloyukka.github.io/cybernetic-floating-watermill/>|<https://github.com/haloyukka/cybernetic-floating-watermill>|🟢 Active|
+|voxel-floating-island|<https://haloyukka.github.io/voxel-floating-island/>|<https://github.com/haloyukka/voxel-floating-island>|🟢 Active|
+|procedural-stone-bridge|<https://haloyukka.github.io/procedural-stone-bridge/>|<https://github.com/haloyukka/procedural-stone-bridge>|🟢 Active|
 
 ### Game
 
@@ -30,3 +33,4 @@
 |Project|Pages|GitHub|備考・関連リンク|
 |:--|:--|:--|:--|
 |FRAME-SCRAMBLER|<https://haloyukka.github.io/FRAME-SCRAMBLER/>|<https://github.com/haloyukka/FRAME-SCRAMBLER>|🟢 Active|
+|event-post-gen|<https://haloyukka.github.io/event-post-gen/>|<https://github.com/haloyukka/event-post-gen>|🟢 Active|

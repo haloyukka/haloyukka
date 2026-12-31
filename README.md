@@ -24,9 +24,9 @@
 
 | Date | Event | Venue |
 |---|---|---|
-| 2026/12/27 | [プロジェクトセカイ COLORFUL LIVE 6th – Crossing –](https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html) | ワールド記念ホール（兵庫） |
-| 2026/12/30 | [VIRAL](https://zerotokyo.zaiko.io/ja/e/viral-1230) | ZEROTOKYO（東京） |
 | 2027/01/15 | [GOLD DISC](https://zerotokyo.zaiko.io/ja/e/gold-disc-0115) | ZEROTOKYO（東京） |
+| 2027/01/30 | [KMNZ 6th ONE-MAN LIVE "BREAK OUT"](https://rkmusic.jp/info/1049/) | Shibuya LOVEZ（東京） |
+| 2027/02/06 | [SNOW MIKU LIVE! 2027](https://snowmiku.com/2027/event-live.html) | Zepp Sapporo（北海道） |
 
 [→ すべての予定・履歴](./live-archive/encore-log.md)
 

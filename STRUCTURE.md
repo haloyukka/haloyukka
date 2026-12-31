@@ -5,6 +5,8 @@ haloyukka/
 ├─ README.md
 ├─ STRUCTURE.md
 ├─ CONTRIBUTING.md
+├─ .claude/
+│  └─ skills/add-setlist/
 ├─ .github/
 │  └─ pull_request_template.md
 ├─ docs/
@@ -12,18 +14,20 @@ haloyukka/
 ├─ assets/
 │  ├─ halo.svg
 │  └─ palette.md
-├─ engineering/
-│  ├─ profile.md
-│  └─ projects/
+├─ engineering-archive/
+├─ creative-archive/
 ├─ live-archive/
 │  ├─ 2026/
 │  ├─ setlists/
 │  │  └─ 2026/
 │  └─ templates/
 ├─ music-archive/
+│  ├─ docs/
+│  ├─ songs/data/
+│  └─ templates/
 ├─ food-archive/
 │  └─ data/
-└─ creative-archive/
+└─ investment-archive/
 ```
 
 ## Recommended production setup

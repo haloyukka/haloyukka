@@ -42,7 +42,7 @@
 
 ### HYPERSAW/超躁
 
-* 2027年02月20日 (土) 16:00 会場
+* 2027年02月20日 (土) 16:00 開場
 * WOMB
 * <https://tribalcon.zaiko.io/ja/e/hypersaw-utsu-p-oneman>
 

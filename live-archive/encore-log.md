@@ -18,15 +18,6 @@
 
 ## 🥳 参加予定
 
-### VIRAL
-
-* 2026/12/30(水) 23:00 開場
-* ZEROTOKYO（東京都）
-* <https://zerotokyo.zaiko.io/ja/e/viral-1230>
-
-> [!NOTE]
-> ※23:00 OPEN / START、翌4:30 CLOSE。【一般販売】FASTPASS TICKET。電子チケット（ZAIKO）で入場。
-
 ### GOLD DISC
 
 * 2027/01/15(金) 23:00 開場
@@ -72,6 +63,15 @@
 * <https://pjsekai.sega.jp/colorfullive/6th-crossing/index.html>
 
 ## 📜 History
+
+### VIRAL
+
+* 2026/12/30(水) 23:00 開場
+* ZEROTOKYO（東京都）
+* <https://zerotokyo.zaiko.io/ja/e/viral-1230>
+
+> [!NOTE]
+> ※23:00 OPEN / START、翌4:30 CLOSE。【一般販売】FASTPASS TICKET。電子チケット（ZAIKO）で入場。
 
 ### プロジェクトセカイ COLORFUL LIVE 6th – Crossing –  
 
